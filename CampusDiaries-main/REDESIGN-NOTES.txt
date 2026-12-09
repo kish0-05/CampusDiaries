@@ -1,0 +1,19 @@
+# Campus Diaries — refreshed website files
+
+## What changed
+- Unified the masthead and split wordmark across the homepage, category pages, and article pages.
+- Added a cohesive Tuscan-paper palette, dotted desktop-like background, editorial typography, softer photo treatment, and responsive layouts.
+- Added playful hover/reveal motion and a draggable paper reminder on the homepage.
+- Standardized article reading layouts and category-page cards.
+- Kept the existing article files, article database, image assets, and Buttondown newsletter integration.
+
+## Important content note
+The uploaded `article5.html` was a duplicate of an older homepage, not the room-organization article. The refreshed `article5.html` is therefore a clearly labelled preview using only the room-guide title and description already present in the category page. The original duplicate has been retained as `article5-homepage-copy-backup.html`. Add the full room-guide article text when you have it.
+
+## Before publishing
+1. Upload the contents of this folder to your GitHub repository, replacing the corresponding website files.
+2. Keep the `images/` folder and all existing article files.
+3. In `article7.html`, replace the existing `YOUR-...-AFFILIATE-LINK` placeholders with your real affiliate URLs (or remove those links if you do not use them).
+4. Open the GitHub Pages website on desktop and mobile after the commit. Check the newsletter form and article links.
+
+The homepage is `index.html`. The two new shared design files are `campus-refresh.css` and `campus-refresh.js`.
